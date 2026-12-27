@@ -1,0 +1,69 @@
+id_crucero,puerto_atraque,nombre_crucero,naviera,fecha_atraque,pasajeros_totales,pasajeros_por_clase,excursiones,tasa_ocupacion
+1,Puerto de Barcelona,Symphony of the Seas,Royal Caribbean,2026-05-12,5420,"{'suite': 420, 'balcon': 2800, 'interior': 2200}","['Sagrada Familia', 'Girona Game of Thrones']",94.2
+2,Puerto de Palma de Mallorca,Symphony of the Seas,Royal Caribbean,2026-05-19,5510,"{'suite': 450, 'balcon': 2860, 'interior': 2200}",['Cuevas del Drach'],95.8
+3,Puerto de Sevilla,Symphony of the Seas,Royal Caribbean,2026-05-26,5390,"{'suite': 410, 'balcon': 2780, 'interior': 2200}","['Italica Romana', 'Visita Aljarafe']",93.7
+4,Puerto de Cádiz,MS Iona,P&O Cruises,2026-05-15,4810,"{'suite': 310, 'balcon': 2500, 'interior': 2000}","['Vejer de la Frontera', 'Playas Cadiz']",91.5
+5,Puerto de Barcelona,MS Iona,P&O Cruises,2026-05-29,4920,"{'suite': 320, 'balcon': 2550, 'interior': 2050}","['Sagrada Familia', 'Montserrat']",93.6
+6,Puerto de Barcelona,Costa Smeralda,Costa Cruceros,2026-06-01,6124,"{'suite': 524, 'balcon': 3100, 'interior': 2500}",['Montserrat'],96.8
+7,Puerto de Málaga,Costa Smeralda,Costa Cruceros,2026-06-08,5980,"{'suite': 480, 'balcon': 3050, 'interior': 2450}","['Marbella y Puerto Banus', 'Ronda']",94.5
+8,Puerto de Barcelona,Costa Smeralda,Costa Cruceros,2026-06-15,6210,"{'suite': 550, 'balcon': 3160, 'interior': 2500}","['Sagrada Familia', 'Tapas Experiencia']",98.1
+9,Puerto de Las Palmas,Grand Voyager,Iberojet,2026-05-14,820,"{'suite': 40, 'balcon': 180, 'interior': 600}","['Roque Nublo', 'Bandama']",88.5
+10,Puerto de Barcelona,Grand Voyager,Iberojet,2026-05-28,840,"{'suite': 45, 'balcon': 195, 'interior': 600}","['Montserrat', 'La Roca Village']",90.7
+11,Puerto de Barcelona,Bolero,Pullmantur,2026-07-22,780,"{'suite': 30, 'balcon': 150, 'interior': 600}","['Alta Gastronomia', 'Montserrat Privado']",85.2
+12,Puerto de Sevilla,Bolero,Pullmantur,2026-08-05,810,"{'suite': 35, 'balcon': 155, 'interior': 620}","['Visita Jerez y Caballos', 'Catedral de Sevilla']",88.5
+13,Puerto de Barcelona,Splendour of the Seas,Royal Caribbean,2026-06-10,1800,"{'suite': 120, 'balcon': 680, 'interior': 1000}","['Sagrada Familia', 'Camp Nou Experience']",90.1
+14,Puerto de Palma de Mallorca,Splendour of the Seas,Royal Caribbean,2026-06-24,1850,"{'suite': 125, 'balcon': 705, 'interior': 1020}","['Cuevas del Hams', 'Playa de Palma']",92.6
+15,Puerto de Barcelona,La Belle de Cadix,CroisiEurope,2026-04-12,162,"{'suite': 12, 'balcon': 50, 'interior': 100}","['Montserrat', 'Montjuic']",87.0
+16,Puerto de Las Palmas,La Belle de Cadix,CroisiEurope,2026-04-19,174,"{'suite': 14, 'balcon': 60, 'interior': 100}","['Dunas Maspalomas', 'Teide']",93.5
+17,Puerto de Barcelona,Costa Victoria,Costa Cruceros,2026-09-05,2100,"{'suite': 150, 'balcon': 750, 'interior': 1200}",['Sitges Romantico'],92.4
+18,Puerto de Las Palmas,Costa Victoria,Costa Cruceros,2026-09-19,2150,"{'suite': 155, 'balcon': 775, 'interior': 1220}",['Bandama y Teror'],94.6
+19,Puerto de Sevilla,Laipreachan,Fred. Olsen,2026-01-18,950,"{'suite': 60, 'balcon': 290, 'interior': 600}","['Real Alcazar de Sevilla', 'Show Flamenco']",86.7
+20,Puerto de Palma de Mallorca,Laipreachan,Fred. Olsen,2026-02-01,980,"{'suite': 62, 'balcon': 298, 'interior': 620}",['Valldemossa'],89.4
+21,Puerto de Palma de Mallorca,Oceanic,Pullmantur,2026-06-12,1550,"{'suite': 80, 'balcon': 470, 'interior': 1000}","['Catedral de Palma', 'Castillo Bellver']",94.1
+22,Puerto de Cádiz,Oceanic,Pullmantur,2026-06-26,1590,"{'suite': 85, 'balcon': 485, 'interior': 1020}","['Sevilla Monumental', 'Bodegas Jerez']",96.5
+23,Puerto de Barcelona,Voyager of the Seas,Royal Caribbean,2026-08-02,3600,"{'suite': 310, 'balcon': 1490, 'interior': 1800}","['Montserrat', 'Poble Espanyol']",95.6
+24,Puerto de Las Palmas,Voyager of the Seas,Royal Caribbean,2026-08-16,3680,"{'suite': 315, 'balcon': 1515, 'interior': 1850}",['Sur de Gran Canaria'],97.7
+25,Puerto de Barcelona,Independence of the Seas,Royal Caribbean,2026-05-18,4150,"{'suite': 350, 'balcon': 1800, 'interior': 2000}","['Girona Medieval', 'Shopping Express', 'Tapas y Flamenco']",93.5
+26,Puerto de Málaga,Independence of the Seas,Royal Caribbean,2026-06-01,4210,"{'suite': 360, 'balcon': 1830, 'interior': 2020}","['Mijas Pueblo', 'Cuevas de Nerja']",94.9
+27,Puerto de Málaga,Adventure of the Seas,Royal Caribbean,2026-06-11,3680,"{'suite': 300, 'balcon': 1580, 'interior': 1800}","['Ronda Historica', 'Bodegas Malaga']",96.1
+28,Puerto de Sevilla,Adventure of the Seas,Royal Caribbean,2026-06-25,3740,"{'suite': 310, 'balcon': 1610, 'interior': 1820}","['Palacio de las Duenas', 'Flamenco Pura Esencia']",97.7
+29,Puerto de Sevilla,MSC Splendida,MSC Cruceros,2026-07-03,3900,"{'suite': 310, 'balcon': 1690, 'interior': 1900}","['Catedral y Giralda', 'Paseo Guadalquivir']",95.2
+30,Puerto de Palma de Mallorca,MSC Splendida,MSC Cruceros,2026-07-17,3950,"{'suite': 315, 'balcon': 1715, 'interior': 1920}",['Valldemossa'],96.4
+31,Puerto de Barcelona,Liberty of the Seas,Royal Caribbean,2026-08-20,4200,"{'suite': 360, 'balcon': 1840, 'interior': 2000}",['Girona Medieval'],97.3
+32,Puerto de Sevilla,Liberty of the Seas,Royal Caribbean,2026-09-03,4110,"{'suite': 350, 'balcon': 1810, 'interior': 1950}","['Catedral de Sevilla sin colas', 'Paseo Triana']",95.2
+33,Puerto de Palma de Mallorca,Azamara Journey,Azamara,2026-10-05,670,"{'suite': 110, 'balcon': 350, 'interior': 210}","['Cuevas del Drach', 'Palma Aquarium']",92.5
+34,Puerto de Barcelona,Azamara Journey,Azamara,2026-10-19,685,"{'suite': 115, 'balcon': 360, 'interior': 210}","['Sagrada Familia', 'Tapas Tour']",94.6
+35,Puerto de Palma de Mallorca,Allure of the Seas,Royal Caribbean,2026-05-19,6100,"{'suite': 520, 'balcon': 3080, 'interior': 2500}","['Cuevas del Drach', 'Valldemossa', 'Catamaran Tour']",96.4
+36,Puerto de Barcelona,Allure of the Seas,Royal Caribbean,2026-06-02,6240,"{'suite': 540, 'balcon': 3150, 'interior': 2550}",['Panoramica de Barcelona'],98.6
+37,Puerto de Sevilla,Harmony of the Seas,Royal Caribbean,2026-08-14,6250,"{'suite': 540, 'balcon': 3110, 'interior': 2600}","['Feria de Abril Experiencia VIP', 'Catas Reales Alcazar']",97.8
+38,Puerto de Barcelona,Harmony of the Seas,Royal Caribbean,2026-08-28,6310,"{'suite': 550, 'balcon': 3140, 'interior': 2620}",['Montserrat y Codorniu'],98.7
+39,Puerto de Málaga,Symphony of the Seas,Royal Caribbean,2026-05-06,6300,"{'suite': 550, 'balcon': 3150, 'interior': 2600}","['Mijas Pueblo', 'Museo Picasso']",96.9
+40,Puerto de Barcelona,Symphony of the Seas,Royal Caribbean,2026-04-25,6420,"{'suite': 570, 'balcon': 3210, 'interior': 2640}","['Montserrat', 'Shopping Express']",98.7
+41,Puerto de Barcelona,MSC Grandiosa,MSC Cruceros,2026-06-26,2400,"{'suite': 200, 'balcon': 1200, 'interior': 1000}","['Sagrada Familia', 'Shopping La Roca']",49.1
+42,Puerto de Palma de Mallorca,MSC Grandiosa,MSC Cruceros,2026-07-10,2550,"{'suite': 210, 'balcon': 1290, 'interior': 1050}",['Cuevas del Drach'],52.1
+43,Puerto de Palma de Mallorca,Mein Schiff 2,TUI Cruises,2026-07-15,1350,"{'suite': 150, 'balcon': 700, 'interior': 500}","['Castillo Bellver', 'Playa Mago']",46.5
+44,Puerto de Barcelona,Mein Schiff 2,TUI Cruises,2026-07-29,1410,"{'suite': 155, 'balcon': 735, 'interior': 520}",['Panoramica de Barcelona'],48.6
+45,Puerto de Barcelona,La Belle de Cadix,CroisiEurope,2026-05-03,150,"{'suite': 10, 'balcon': 40, 'interior': 100}","['Panoramica de Barcelona', 'Shopping']",83.3
+46,Puerto de Palma de Mallorca,La Belle de Cadix,CroisiEurope,2026-05-10,165,"{'suite': 12, 'balcon': 53, 'interior': 100}","['Playa de Palma', 'Valldemossa']",91.6
+47,Puerto de Barcelona,Wonder of the Seas,Royal Caribbean,2026-05-14,6400,"{'suite': 600, 'balcon': 3300, 'interior': 2500}","['Barrio Gotico', 'Pueblo Espanol']",91.4
+48,Puerto de Málaga,Wonder of the Seas,Royal Caribbean,2026-05-28,6620,"{'suite': 620, 'balcon': 3400, 'interior': 2600}",['La Alhambra de Granada'],94.5
+49,Puerto de Sevilla,MSC Seaview,MSC Cruceros,2026-07-08,4950,"{'suite': 350, 'balcon': 2600, 'interior': 2000}","['Ruta de Tapas Triana', 'Carmona Monumental']",94.7
+50,Puerto de Barcelona,MSC Seaview,MSC Cruceros,2026-07-22,5080,"{'suite': 370, 'balcon': 2660, 'interior': 2050}","['Sagrada Familia', 'Montserrat VIP']",97.2
+51,Puerto de Palma de Mallorca,Norwegian Epic,Norwegian Cruise Line,2026-05-10,4100,"{'suite': 300, 'balcon': 2000, 'interior': 1800}",['Playa Formentor'],93.1
+52,Puerto de Barcelona,Norwegian Epic,Norwegian Cruise Line,2026-05-24,4180,"{'suite': 310, 'balcon': 2050, 'interior': 1820}",['Sitges Romantico'],95.0
+53,Puerto de Barcelona,Celebrity Apex,Celebrity Cruises,2026-06-02,2900,"{'suite': 350, 'balcon': 1550, 'interior': 1000}","['Sagrada Familia', 'Montserrat', 'Sitges Romantico']",92.6
+54,Puerto de Málaga,Celebrity Apex,Celebrity Cruises,2026-06-16,2950,"{'suite': 360, 'balcon': 1580, 'interior': 1010}",['Ronda y Tajo'],94.2
+55,Puerto de Barcelona,Enchanted Princess,Princess Cruises,2026-09-12,3560,"{'suite': 300, 'balcon': 1760, 'interior': 1500}","['Sagrada Familia', 'Montserrat', 'Tapas Tour']",91.2
+56,Puerto de Santa Cruz de Tenerife,Enchanted Princess,Princess Cruises,2026-09-26,3620,"{'suite': 310, 'balcon': 1800, 'interior': 1510}","['Teide Astronomico', 'Anaga Secreta']",92.8
+57,Puerto de Sevilla,Valiant Lady,Virgin Voyages,2026-06-04,2650,"{'suite': 250, 'balcon': 1600, 'interior': 800}","['Parque Maria Luisa', 'Barrio de Santa Cruz']",90.1
+58,Puerto de Barcelona,Valiant Lady,Virgin Voyages,2026-06-11,2710,"{'suite': 260, 'balcon': 1650, 'interior': 800}","['Tapas por Born', 'Poble Espanyol']",92.1
+59,Puerto de Barcelona,Azamara Quest,Azamara,2026-03-26,680,"{'suite': 120, 'balcon': 360, 'interior': 200}",['Ruta Modernista'],93.2
+60,Puerto de Palma de Mallorca,Azamara Quest,Azamara,2026-04-09,694,"{'suite': 124, 'balcon': 370, 'interior': 200}","['Vuelta a la Isla', 'Palma Monumental']",95.1
+61,Puerto de Barcelona,Disney Dream,Disney Cruise Line,2026-07-14,3800,"{'suite': 400, 'balcon': 2000, 'interior': 1400}","['Sagrada Familia', 'Sitges']",95.0
+62,Puerto de Palma de Mallorca,Disney Dream,Disney Cruise Line,2026-07-28,3910,"{'suite': 420, 'balcon': 2050, 'interior': 1440}","['Cuevas del Drach', 'Catedral']",97.7
+63,Puerto de Barcelona,Azamara Quest,Azamara,2026-10-02,680,"{'suite': 120, 'balcon': 360, 'interior': 200}","['Girona Medieval', 'Parque Guell']",94.4
+64,Puerto de Barcelona,Silver Dawn,Silversea,2026-04-18,580,"{'suite': 580, 'balcon': 0, 'interior': 0}","['Ibiza Beach Club', 'Barcelona Secreta']",91.1
+65,Puerto de Málaga,Anthem of the Seas,Royal Caribbean,2026-01-12,4100,"{'suite': 300, 'balcon': 2200, 'interior': 1600}","['La Alhambra de Granada', 'Caminito del Rey']",93.6
+66,Puerto de Barcelona,Anthem of the Seas,Royal Caribbean,2026-01-26,4150,"{'suite': 310, 'balcon': 2240, 'interior': 1600}","['Montserrat', 'Camp Nou Experience']",94.7
+67,Puerto de Barcelona,Evrima,Ritz-Carlton Yacht Collection,2026-05-20,294,"{'suite': 294, 'balcon': 0, 'interior': 0}","['Bus Turistico', 'Poble Espanyol']",98.0
+68,Puerto de Barcelona,Queen Anne,Cunard Line,2026-03-05,2950,"{'suite': 450, 'balcon': 1500, 'interior': 1000}","['Catamaran Sunset', 'Ruta de Tapas']",92.1
